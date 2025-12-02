@@ -7,7 +7,8 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddOpenApi();
 
 // registracia sluzby ThermometerService pre Dependency Injection
-builder.Services.AddScoped<IThermometerService, ThermometerService>();
+//builder.Services.AddScoped<IThermometerService, ThermometerService>();
+builder.Services.AddSingleton<IThermometerService, ThermometerService>();
 
 var app = builder.Build();
 
@@ -38,6 +39,16 @@ app.MapGet("/lastTemperature", (IThermometerService thermometerService) =>
 .WithName("GetLastTemperature")
 .Produces<double>(StatusCodes.Status200OK)
 .Produces(StatusCodes.Status404NotFound);
+
+app.MapPost("/addTemperature", (double temperature, IThermometerService thermometerService) =>
+{
+    thermometerService.AddTemperature(temperature);
+
+    //return Results.Ok();
+    return Results.Ok($"Teplota {temperature:F2} ulozena");
+})
+.WithName("AddTemperature")
+.Produces(StatusCodes.Status200OK);
 
 app.Run();
 
