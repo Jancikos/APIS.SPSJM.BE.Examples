@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RazorPages", "RazorPages\Ra
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorApp", "BlazorApp\BlazorApp.csproj", "{0117A7EC-63AD-4D9A-97E4-7AE0BAD8FDFB}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinimalAPI", "MinimalAPI\MinimalAPI.csproj", "{4CC775DC-774B-4F28-975F-2EAB69198AF3}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{0117A7EC-63AD-4D9A-97E4-7AE0BAD8FDFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{0117A7EC-63AD-4D9A-97E4-7AE0BAD8FDFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{0117A7EC-63AD-4D9A-97E4-7AE0BAD8FDFB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4CC775DC-774B-4F28-975F-2EAB69198AF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4CC775DC-774B-4F28-975F-2EAB69198AF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4CC775DC-774B-4F28-975F-2EAB69198AF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4CC775DC-774B-4F28-975F-2EAB69198AF3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
