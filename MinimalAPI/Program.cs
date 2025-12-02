@@ -10,6 +10,13 @@ var app = builder.Build();
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
+
+    // Pridanie podpory pre Swagger UI
+    app.UseSwaggerUI(options =>
+    {
+        options.SwaggerEndpoint("/openapi/v1.json", "My Minimal API V1");
+        options.RoutePrefix = "swagger"; // Or set to "" to serve at the root
+    });
 }
 
 app.UseHttpsRedirection();
